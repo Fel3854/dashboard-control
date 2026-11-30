@@ -734,6 +734,11 @@
       "nombre": "ERP Masterbus",
       "estado": "LENTO",
       "timestamp": "2026-11-29T18:16:29.817Z"
+    },
+    {
+      "nombre": "ERP Masterbus",
+      "estado": "OK",
+      "timestamp": "2026-11-30T00:29:06.773Z"
     }
   ]
 }
