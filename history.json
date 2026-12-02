@@ -759,6 +759,11 @@
       "nombre": "Rotacion",
       "estado": "OK",
       "timestamp": "2026-12-01T10:55:39.866Z"
+    },
+    {
+      "nombre": "Fichadas Mantenimiento",
+      "estado": "OK",
+      "timestamp": "2026-12-02T08:33:55.002Z"
     }
   ]
 }
