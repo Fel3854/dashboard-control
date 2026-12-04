@@ -779,6 +779,16 @@
       "nombre": "Rotacion",
       "estado": "INACTIVO",
       "timestamp": "2026-12-04T16:04:58.819Z"
+    },
+    {
+      "nombre": "ERP Masterbus",
+      "estado": "OK",
+      "timestamp": "2026-12-04T23:11:22.104Z"
+    },
+    {
+      "nombre": "Rotacion",
+      "estado": "OK",
+      "timestamp": "2026-12-04T23:11:22.104Z"
     }
   ]
 }
