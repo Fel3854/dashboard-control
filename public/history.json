@@ -789,6 +789,11 @@
       "nombre": "Rotacion",
       "estado": "OK",
       "timestamp": "2026-12-04T23:11:22.104Z"
+    },
+    {
+      "nombre": "Consultas BD Mantenimiento",
+      "estado": "LENTO",
+      "timestamp": "2026-12-05T04:29:14.379Z"
     }
   ]
 }

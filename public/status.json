@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-04T23:11:22.104Z",
+  "timestamp": "2026-12-05T04:29:14.379Z",
   "uptime_ventana_dias": 30,
   "proyectos": [
     {
       "nombre": "Sistema Cubiertas",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 1966,
+      "latencia_ms": 2130,
       "http_code": 200,
       "plataforma": "Vercel",
       "desde": "2026-11-20T02:31:08.042Z",
@@ -19,7 +19,7 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login + cubiertas montadas de una unidad (valida login, DB y lógica)",
-        "duracion_ms": 758,
+        "duracion_ms": 347,
         "desde": "2026-09-14T21:02:28.621Z"
       },
       "tls": {
@@ -36,21 +36,21 @@
     {
       "nombre": "Consultas BD Mantenimiento",
       "tipo": "pull",
-      "estado": "OK",
-      "latencia_ms": 144,
+      "estado": "LENTO",
+      "latencia_ms": 5203,
       "http_code": 200,
       "plataforma": "Render",
-      "desde": "2026-10-27T12:03:40.981Z",
+      "desde": "2026-12-05T04:29:14.379Z",
       "salud": {
         "status": "ok",
         "version": "1.0.0",
         "db": "ok",
-        "uptime_s": 145034
+        "uptime_s": 164111
       },
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Consulta de bases operativas (lee la DB, sin login)",
-        "duracion_ms": 130,
+        "duracion_ms": 190,
         "desde": "2026-06-29T17:15:05.246Z"
       },
       "tls": {
@@ -68,7 +68,7 @@
       "nombre": "Controles Stock Telegram",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 128,
+      "latencia_ms": 74,
       "http_code": 200,
       "plataforma": "Cloud Run",
       "desde": "2026-09-22T19:09:10.602Z",
@@ -88,7 +88,7 @@
       "nombre": "Fichadas Mantenimiento",
       "tipo": "pull",
       "estado": "LENTO",
-      "latencia_ms": 3603,
+      "latencia_ms": 3693,
       "http_code": 200,
       "plataforma": "Modal",
       "desde": "2026-12-04T07:14:38.126Z",
@@ -98,7 +98,7 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Listado de sectores (API real, sin login)",
-        "duracion_ms": 102,
+        "duracion_ms": 59,
         "desde": "2026-08-04T20:14:48.446Z"
       },
       "tls": {
@@ -116,14 +116,14 @@
       "nombre": "Capacitaciones RRHH",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 1389,
+      "latencia_ms": 1104,
       "http_code": 200,
       "plataforma": "Vercel",
       "desde": "2026-11-21T15:32:44.264Z",
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real vía Supabase Auth (signInWithPassword)",
-        "duracion_ms": 1441,
+        "duracion_ms": 1086,
         "desde": "2026-08-19T12:14:10.963Z"
       },
       "tls": {
@@ -141,7 +141,7 @@
       "nombre": "ERP Masterbus",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 1076,
+      "latencia_ms": 2699,
       "http_code": 200,
       "plataforma": "propio",
       "desde": "2026-12-04T23:11:22.104Z",
@@ -149,7 +149,7 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real (Laravel: CSRF + sesión, toca usuarios)",
-        "duracion_ms": 244,
+        "duracion_ms": 174,
         "desde": "2026-09-12T23:11:05.764Z"
       },
       "tls": {
