@@ -794,6 +794,11 @@
       "nombre": "Consultas BD Mantenimiento",
       "estado": "LENTO",
       "timestamp": "2026-12-05T04:29:14.379Z"
+    },
+    {
+      "nombre": "Consultas BD Mantenimiento",
+      "estado": "OK",
+      "timestamp": "2026-12-05T13:40:23.604Z"
     }
   ]
 }
