@@ -834,6 +834,11 @@
       "nombre": "Rotacion",
       "estado": "INACTIVO",
       "timestamp": "2026-12-07T23:41:24.042Z"
+    },
+    {
+      "nombre": "Rotacion",
+      "estado": "OK",
+      "timestamp": "2026-12-08T08:39:32.322Z"
     }
   ]
 }
