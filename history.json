@@ -1,19 +1,9 @@
 {
   "eventos": [
     {
-      "nombre": "Capacitaciones RRHH",
-      "estado": "OK",
-      "timestamp": "2026-07-05T17:52:03.504Z"
-    },
-    {
       "nombre": "Rotacion",
       "estado": "OK",
       "timestamp": "2026-07-20T16:25:46.810Z"
-    },
-    {
-      "nombre": "Consultas BD Mantenimiento",
-      "estado": "OK",
-      "timestamp": "2026-08-19T11:41:06.627Z"
     },
     {
       "nombre": "Sistema Cubiertas",
@@ -36,12 +26,12 @@
       "timestamp": "2026-09-04T13:42:48.157Z"
     },
     {
-      "nombre": "Consultas BD Mantenimiento",
+      "nombre": "Capacitaciones RRHH",
       "estado": "LENTO",
       "timestamp": "2026-09-10T18:32:48.552Z"
     },
     {
-      "nombre": "Capacitaciones RRHH",
+      "nombre": "Consultas BD Mantenimiento",
       "estado": "LENTO",
       "timestamp": "2026-09-10T18:32:48.552Z"
     },
