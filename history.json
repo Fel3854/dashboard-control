@@ -21,34 +21,14 @@
       "timestamp": "2026-08-23T04:04:50.097Z"
     },
     {
-      "nombre": "Fichadas Mantenimiento",
-      "estado": "LENTO",
-      "timestamp": "2026-09-04T13:42:48.157Z"
-    },
-    {
-      "nombre": "Capacitaciones RRHH",
-      "estado": "LENTO",
-      "timestamp": "2026-09-10T18:32:48.552Z"
-    },
-    {
-      "nombre": "Consultas BD Mantenimiento",
-      "estado": "LENTO",
-      "timestamp": "2026-09-10T18:32:48.552Z"
-    },
-    {
-      "nombre": "Consultas BD Mantenimiento",
-      "estado": "OK",
-      "timestamp": "2026-09-10T21:11:01.080Z"
-    },
-    {
       "nombre": "Capacitaciones RRHH",
       "estado": "OK",
       "timestamp": "2026-09-10T21:11:01.080Z"
     },
     {
-      "nombre": "Fichadas Mantenimiento",
+      "nombre": "Consultas BD Mantenimiento",
       "estado": "OK",
-      "timestamp": "2026-09-11T01:11:35.389Z"
+      "timestamp": "2026-09-10T21:11:01.080Z"
     },
     {
       "nombre": "Fichadas Mantenimiento",
