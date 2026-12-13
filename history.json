@@ -32,11 +32,6 @@
     },
     {
       "nombre": "Sistema Cubiertas",
-      "estado": "LENTO",
-      "timestamp": "2026-09-14T01:00:29.130Z"
-    },
-    {
-      "nombre": "Sistema Cubiertas",
       "estado": "OK",
       "timestamp": "2026-09-14T06:13:02.641Z"
     },
@@ -794,6 +789,11 @@
       "nombre": "Rotacion",
       "estado": "OK",
       "timestamp": "2026-12-08T08:39:32.322Z"
+    },
+    {
+      "nombre": "Fichadas Mantenimiento",
+      "estado": "OK",
+      "timestamp": "2026-12-13T14:23:00.009Z"
     }
   ]
 }
