@@ -1,11 +1,6 @@
 {
   "eventos": [
     {
-      "nombre": "Rotacion",
-      "estado": "OK",
-      "timestamp": "2026-07-20T16:25:46.810Z"
-    },
-    {
       "nombre": "Controles Stock Telegram",
       "estado": "OK",
       "timestamp": "2026-08-23T03:15:13.523Z"
@@ -34,11 +29,6 @@
       "nombre": "Sistema Cubiertas",
       "estado": "OK",
       "timestamp": "2026-09-14T06:13:02.641Z"
-    },
-    {
-      "nombre": "Rotacion",
-      "estado": "CAIDO",
-      "timestamp": "2026-09-14T18:34:54.233Z"
     },
     {
       "nombre": "Rotacion",
@@ -794,6 +784,11 @@
       "nombre": "Fichadas Mantenimiento",
       "estado": "OK",
       "timestamp": "2026-12-13T14:23:00.009Z"
+    },
+    {
+      "nombre": "Fichadas Mantenimiento",
+      "estado": "LENTO",
+      "timestamp": "2026-12-14T05:14:15.051Z"
     }
   ]
 }

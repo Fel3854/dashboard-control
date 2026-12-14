@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-13T14:23:00.009Z",
+  "timestamp": "2026-12-14T05:14:15.051Z",
   "uptime_ventana_dias": 30,
   "proyectos": [
     {
       "nombre": "Sistema Cubiertas",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 2342,
+      "latencia_ms": 2448,
       "http_code": 200,
       "plataforma": "Vercel",
       "desde": "2026-12-06T19:09:43.595Z",
@@ -19,7 +19,7 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login + cubiertas montadas de una unidad (valida login, DB y lógica)",
-        "duracion_ms": 503,
+        "duracion_ms": 660,
         "desde": "2026-09-14T21:02:28.621Z"
       },
       "tls": {
@@ -37,7 +37,7 @@
       "nombre": "Consultas BD Mantenimiento",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 170,
+      "latencia_ms": 311,
       "http_code": 200,
       "plataforma": "Render",
       "desde": "2026-12-05T13:40:23.604Z",
@@ -45,17 +45,17 @@
         "status": "ok",
         "version": "1.0.0",
         "db": "ok",
-        "uptime_s": 172286
+        "uptime_s": 225762
       },
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Consulta de bases operativas (lee la DB, sin login)",
-        "duracion_ms": 127,
+        "duracion_ms": 166,
         "desde": "2026-06-29T17:15:05.246Z"
       },
       "tls": {
         "valido_hasta": "Feb 17 22:53:10 2027 GMT",
-        "dias_para_vencer": 66
+        "dias_para_vencer": 65
       },
       "uptimes": {
         "7": 100,
@@ -68,13 +68,13 @@
       "nombre": "Controles Stock Telegram",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 114,
+      "latencia_ms": 80,
       "http_code": 200,
       "plataforma": "Cloud Run",
       "desde": "2026-09-22T19:09:10.602Z",
       "salud": null,
       "tls": {
-        "valido_hasta": "Feb 22 08:33:57 2027 GMT",
+        "valido_hasta": "Feb 22 08:33:51 2027 GMT",
         "dias_para_vencer": 70
       },
       "uptimes": {
@@ -87,18 +87,18 @@
     {
       "nombre": "Fichadas Mantenimiento",
       "tipo": "pull",
-      "estado": "OK",
-      "latencia_ms": 2723,
+      "estado": "LENTO",
+      "latencia_ms": 4130,
       "http_code": 200,
       "plataforma": "Modal",
-      "desde": "2026-12-13T14:23:00.009Z",
+      "desde": "2026-12-14T05:14:15.051Z",
       "salud": {
         "status": "ok"
       },
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Listado de sectores (API real, sin login)",
-        "duracion_ms": 93,
+        "duracion_ms": 175,
         "desde": "2026-08-04T20:14:48.446Z"
       },
       "tls": {
@@ -116,14 +116,14 @@
       "nombre": "Capacitaciones RRHH",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 1087,
+      "latencia_ms": 1216,
       "http_code": 200,
       "plataforma": "Vercel",
       "desde": "2026-11-21T15:32:44.264Z",
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real vía Supabase Auth (signInWithPassword)",
-        "duracion_ms": 1531,
+        "duracion_ms": 1319,
         "desde": "2026-08-19T12:14:10.963Z"
       },
       "tls": {
@@ -141,7 +141,7 @@
       "nombre": "ERP Masterbus",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 646,
+      "latencia_ms": 728,
       "http_code": 200,
       "plataforma": "propio",
       "desde": "2026-12-06T19:09:43.595Z",
@@ -149,12 +149,12 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real (Laravel: CSRF + sesión, toca usuarios)",
-        "duracion_ms": 245,
+        "duracion_ms": 204,
         "desde": "2026-09-12T23:11:05.764Z"
       },
       "tls": {
         "valido_hasta": "Feb 14 04:54:42 2027 GMT",
-        "dias_para_vencer": 62
+        "dias_para_vencer": 61
       },
       "uptimes": {
         "7": 100,
@@ -171,12 +171,12 @@
       "http_code": null,
       "plataforma": "local",
       "desde": "2026-12-08T08:39:32.322Z",
-      "ultima_corrida": "2026-12-13T02:28:59Z",
+      "ultima_corrida": "2026-12-14T02:16:08Z",
       "max_silencio_horas": 26,
       "uptimes": {
         "7": 100,
         "30": 100,
-        "90": 99.9
+        "90": 100
       },
       "uptime": 100
     }
