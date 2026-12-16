@@ -789,6 +789,11 @@
       "nombre": "Sistema Cubiertas",
       "estado": "LENTO",
       "timestamp": "2026-12-16T07:46:33.253Z"
+    },
+    {
+      "nombre": "Sistema Cubiertas",
+      "estado": "OK",
+      "timestamp": "2026-12-16T18:26:53.504Z"
     }
   ]
 }
