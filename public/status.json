@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-15T16:31:46.477Z",
+  "timestamp": "2026-12-16T07:46:33.253Z",
   "uptime_ventana_dias": 30,
   "proyectos": [
     {
       "nombre": "Sistema Cubiertas",
       "tipo": "pull",
-      "estado": "OK",
-      "latencia_ms": 2375,
+      "estado": "LENTO",
+      "latencia_ms": 4024,
       "http_code": 200,
       "plataforma": "Vercel",
-      "desde": "2026-12-06T19:09:43.595Z",
+      "desde": "2026-12-16T07:46:33.253Z",
       "salud": {
         "status": "ok",
         "version": "1.0.0",
         "db": "ok",
-        "uptime_s": 2
+        "uptime_s": 4
       },
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login + cubiertas montadas de una unidad (valida login, DB y lógica)",
-        "duracion_ms": 435,
+        "duracion_ms": 573,
         "desde": "2026-09-14T21:02:28.621Z"
       },
       "tls": {
@@ -37,7 +37,7 @@
       "nombre": "Consultas BD Mantenimiento",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 275,
+      "latencia_ms": 167,
       "http_code": 200,
       "plataforma": "Render",
       "desde": "2026-12-05T13:40:23.604Z",
@@ -45,17 +45,17 @@
         "status": "ok",
         "version": "1.0.0",
         "db": "ok",
-        "uptime_s": 352813
+        "uptime_s": 407701
       },
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Consulta de bases operativas (lee la DB, sin login)",
-        "duracion_ms": 199,
+        "duracion_ms": 152,
         "desde": "2026-06-29T17:15:05.246Z"
       },
       "tls": {
         "valido_hasta": "Feb 17 22:53:10 2027 GMT",
-        "dias_para_vencer": 64
+        "dias_para_vencer": 63
       },
       "uptimes": {
         "7": 100,
@@ -68,7 +68,7 @@
       "nombre": "Controles Stock Telegram",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 100,
+      "latencia_ms": 126,
       "http_code": 200,
       "plataforma": "Cloud Run",
       "desde": "2026-09-22T19:09:10.602Z",
@@ -88,7 +88,7 @@
       "nombre": "Fichadas Mantenimiento",
       "tipo": "pull",
       "estado": "LENTO",
-      "latencia_ms": 3512,
+      "latencia_ms": 3133,
       "http_code": 200,
       "plataforma": "Modal",
       "desde": "2026-12-15T16:31:46.477Z",
@@ -98,7 +98,7 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Listado de sectores (API real, sin login)",
-        "duracion_ms": 86,
+        "duracion_ms": 155,
         "desde": "2026-08-04T20:14:48.446Z"
       },
       "tls": {
@@ -116,14 +116,14 @@
       "nombre": "Capacitaciones RRHH",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 1430,
+      "latencia_ms": 1308,
       "http_code": 200,
       "plataforma": "Vercel",
       "desde": "2026-11-21T15:32:44.264Z",
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real vía Supabase Auth (signInWithPassword)",
-        "duracion_ms": 1294,
+        "duracion_ms": 1407,
         "desde": "2026-08-19T12:14:10.963Z"
       },
       "tls": {
@@ -141,7 +141,7 @@
       "nombre": "ERP Masterbus",
       "tipo": "pull",
       "estado": "OK",
-      "latencia_ms": 528,
+      "latencia_ms": 676,
       "http_code": 200,
       "plataforma": "propio",
       "desde": "2026-12-06T19:09:43.595Z",
@@ -149,12 +149,12 @@
       "funcion": {
         "estado": "FUNCION_OK",
         "descripcion": "Login real (Laravel: CSRF + sesión, toca usuarios)",
-        "duracion_ms": 172,
+        "duracion_ms": 249,
         "desde": "2026-09-12T23:11:05.764Z"
       },
       "tls": {
         "valido_hasta": "Feb 14 04:54:42 2027 GMT",
-        "dias_para_vencer": 60
+        "dias_para_vencer": 59
       },
       "uptimes": {
         "7": 100,
@@ -171,7 +171,7 @@
       "http_code": null,
       "plataforma": "local",
       "desde": "2026-12-08T08:39:32.322Z",
-      "ultima_corrida": "2026-12-15T08:07:29Z",
+      "ultima_corrida": "2026-12-16T04:54:00Z",
       "max_silencio_horas": 26,
       "uptimes": {
         "7": 100,
