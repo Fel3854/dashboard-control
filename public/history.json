@@ -1,11 +1,6 @@
 {
   "eventos": [
     {
-      "nombre": "Controles Stock Telegram",
-      "estado": "OK",
-      "timestamp": "2026-08-23T03:15:13.523Z"
-    },
-    {
       "nombre": "Capacitaciones RRHH",
       "estado": "OK",
       "timestamp": "2026-09-10T21:11:01.080Z"
